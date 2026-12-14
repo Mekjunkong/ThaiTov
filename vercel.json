@@ -1,0 +1,144 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/motorcycles.html",
+      "destination": "/travel/motorcycles.html",
+      "permanent": false
+    },
+    {
+      "source": "/chiang-mai-day-trip-en.html",
+      "destination": "/travel/chiang-mai-day-trip-en.html",
+      "permanent": false
+    },
+    {
+      "source": "/activities-en.html",
+      "destination": "/travel/activities-en.html",
+      "permanent": false
+    },
+    {
+      "source": "/activities.html",
+      "destination": "/travel/activities.html",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "destination": "/travel/",
+      "permanent": false
+    },
+    {
+      "source": "/pai-day-trip-en.html",
+      "destination": "/travel/pai-day-trip-en.html",
+      "permanent": false
+    },
+    {
+      "source": "/motorcycles-en.html",
+      "destination": "/travel/motorcycles-en.html",
+      "permanent": false
+    },
+    {
+      "source": "/index-en.html",
+      "destination": "/travel/index-en.html",
+      "permanent": false
+    },
+    {
+      "source": "/chiang-mai-pai-transport-en.html",
+      "destination": "/travel/chiang-mai-pai-transport-en.html",
+      "permanent": false
+    },
+    {
+      "source": "/chiang-mai-pai-transport.html",
+      "destination": "/travel/chiang-mai-pai-transport.html",
+      "permanent": false
+    },
+    {
+      "source": "/pai-day-trip.html",
+      "destination": "/travel/pai-day-trip.html",
+      "permanent": false
+    },
+    {
+      "source": "/chiang-mai-motorbike-guide-en.html",
+      "destination": "/travel/chiang-mai-motorbike-guide-en.html",
+      "permanent": false
+    },
+    {
+      "source": "/chiang-mai-day-trip.html",
+      "destination": "/travel/chiang-mai-day-trip.html",
+      "permanent": false
+    },
+    {
+      "source": "/chiang-mai-motorbike-guide.html",
+      "destination": "/travel/chiang-mai-motorbike-guide.html",
+      "permanent": false
+    },
+    {
+      "source": "/activities/",
+      "destination": "/travel/activities.html",
+      "permanent": false
+    },
+    {
+      "source": "/travel/activities/",
+      "destination": "/travel/activities.html",
+      "permanent": false
+    },
+    {
+      "source": "/activities-en/",
+      "destination": "/travel/activities-en.html",
+      "permanent": false
+    },
+    {
+      "source": "/travel/activities-en/",
+      "destination": "/travel/activities-en.html",
+      "permanent": false
+    },
+    {
+      "source": "/style.css",
+      "destination": "/travel/style.css",
+      "permanent": false
+    },
+    {
+      "source": "/script.js",
+      "destination": "/travel/script.js",
+      "permanent": false
+    },
+    {
+      "source": "/activities.js",
+      "destination": "/travel/activities.js",
+      "permanent": false
+    },
+    {
+      "source": "/activities.css",
+      "destination": "/travel/activities.css",
+      "permanent": false
+    },
+    {
+      "source": "/home-redesign.css",
+      "destination": "/travel/home-redesign.css",
+      "permanent": false
+    },
+    {
+      "source": "/assets/:path*",
+      "destination": "/travel/assets/:path*",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'"
+        }
+      ]
+    }
+  ]
+}
