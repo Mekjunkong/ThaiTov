@@ -148,3 +148,8 @@ footer{flex-wrap:wrap}
 @media(max-width:355px){.utility{font-size:13px}.lead .button{font-size:.92rem}.lead .demo-link{margin-inline:4px 0}}
 @media(prefers-reduced-motion:no-preference){.button,.tier,.choices button{transition:background-color .18s ease-out,color .18s ease-out}.journey:not([hidden]){animation:reveal .24s ease-out}@keyframes reveal{from{opacity:.45;transform:translateY(4px)}}}
 .choices button{justify-content:center;font-weight:600}.lead h1:lang(en){letter-spacing:-.035em}
+
+#pay{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem 2rem;padding:clamp(1rem,4vw,3rem);background:#edf3eb;border-block:1px solid var(--rule);scroll-margin-block-start:1rem}
+#pay>div{flex:1 1 32rem;min-width:0}
+#pay p{margin:0}
+#pay .button{max-width:100%;min-width:0;justify-content:center;text-align:center;border-radius:1.5em}
