@@ -1,0 +1,8 @@
+.bay{position:relative;isolation:isolate;aspect-ratio:1.08;overflow:hidden;border-radius:1.25rem;background:#113747 url(/bay.webp) 50% 30%/cover;box-shadow:0 16px 38px -20px #102e4966}
+.bay video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;pointer-events:none}
+.bay button{position:absolute;right:14px;bottom:14px;background:#071f33cf;border:1px solid #ffffffa3;width:46px;height:46px;border-radius:50%;padding:0;color:white;display:grid;place-items:center}
+.bay button:hover{background:#102e49}
+.bay button:focus-visible{outline:3px solid white;outline-offset:2px;box-shadow:0 0 0 7px #102e49}
+.bay button:before{content:"";border-block:7px solid transparent;border-left:11px solid white;margin-left:3px}
+.bay button.playing:before{border:0;border-inline:4px solid white;width:5px;height:15px;margin:0;box-sizing:content-box}
+@media(max-width:760px){.bay{aspect-ratio:1.30;background-position:50% 12%}.bay video{object-position:50% 12%}}
