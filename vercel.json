@@ -23,8 +23,8 @@
     },
     {
       "source": "/index.html",
-      "destination": "/travel/",
-      "permanent": false
+      "destination": "/",
+      "permanent": true
     },
     {
       "source": "/pai-day-trip-en.html",
